@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELNUR SHUKHRATOV PRODEV</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Orbitron;
+}
+
+body{
+  background:#050510;
+  color:white;
+}
+
+/* background animation */
+body::before{
+  content:"";
+  position:fixed;
+  width:200%;
+  height:200%;
+  background:radial-gradient(circle,#00f7ff22,transparent 40%),
+             radial-gradient(circle,#ff00ff22,transparent 40%);
+  animation:bg 12s linear infinite;
+  z-index:-1;
+}
+
+@keyframes bg{
+  0%{transform:translate(0,0)}
+  50%{transform:translate(-10%,10%)}
+  100%{transform:translate(0,0)}
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:25px;
+}
+
+header h1{
+  font-size:50px;
+  color:#00f7ff;
+  text-shadow:0 0 20px #00f7ff;
+}
+
+/* MENU */
+.menu{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.menu button{
+  padding:10px 14px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.2);
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.menu button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #00f7ff;
+  color:#00f7ff;
+}
+
+/* SECTIONS */
+section{
+  display:none;
+  padding:50px;
+  min-height:80vh;
+}
+
+.active{
+  display:block;
+  animation:fade 0.5s ease;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* CARDS */
+.card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  padding:15px;
+  border-radius:12px;
+  margin:10px 0;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:scale(1.03);
+  box-shadow:0 0 20px #00f7ff55;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ELNUR SHUKHRATOV PRODEV</h1>
+
+  <div class="menu">
+    <button onclick="show('home')">Home</button>
+    <button onclick="show('about')">About Me</button>
+    <button onclick="show('skills')">Skills</button>
+    <button onclick="show('projects')">Projects</button>
+    <button onclick="show('experience')">Experience</button>
+    <button onclick="show('interest')">Interests</button>
+    <button onclick="show('contact')">Contact</button>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <h2>WELCOME</h2>
+
+  <div class="card">
+    👋 Assalomu alaykum! Men — <b>ELNUR SHUKHRATOV</b><br><br>
+
+    💻 Men frontend developer va Telegram bot yaratuvchiman.<br>
+    🚀 Ushbu sayt mening shaxsiy portfolio va loyihalarimni ko‘rsatadi.<br><br>
+
+    🔥 Bu saytda siz ko‘rasiz:<br>
+    - Men haqimda to‘liq ma’lumot<br>
+    - 17 ta web loyiha<br>
+    - 31 ta Telegram bot<br>
+    - Mening tajribam va qiziqishlarim<br><br>
+
+    ⚡ Men 1.5 yillik tajribaga ega developer sifatida real loyihalar ustida ishlaganman.
+  </div>
+
+  <div class="card">
+    🎯 MAQSAD:<br>
+    Kuchli IT kompaniyalarda ishlash va katta startup loyihalar yaratish.
+  </div>
+
+  <div class="card">
+    👉  tugmalar orqali bo‘limlarga o‘ting va meni yaxshiroq tanib oling.
+  </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about">
+<h2>ABOUT ME</h2>
+
+<div class="card">
+👤 Ism: ELNUR SHUKHRATOV<br>
+📍 Joylashuv: O‘zbekiston, Samarqand viloyati, Payariq tumani<br>
+🎂 Yosh: 16 yosh
+</div>
+
+<div class="card">
+💻 Men frontend development va Telegram botlar yaratish bilan shug‘ullanaman. 1.5 yil tajribaga egaman va 48+ project qilganman.
+</div>
+
+<div class="card">
+⚽ Qiziqishlarim:<br>
+- Futbol o‘ynash va tomosha qilish<br>
+- Shahmat (strategiya o‘yinlari)<br>
+- Web development<br>
+- AI va texnologiyalar
+</div>
+
+<div class="card">
+🏆 Sevimli futbol klublarim:<br>
+- Real Madrid 🤍<br>
+- Manchester City 💙<br>
+- AC Milan ❤️🖤
+</div>
+
+<div class="card">
+🎯 MAQSADLARIM:<br><br>
+
+Men kelajakda yirik IT kompaniyalarda (katta korxonalar va international tech kompaniyalar) ishlashni maqsad qilganman.<br><br>
+
+💼 Asosiy maqsadlarim:<br>
+- Kuchli Full Stack Developer bo‘lish<br>
+- Real loyiha va startuplar yaratish<br>
+- Google, Microsoft yoki shunga o‘xshash kompaniyalarda ishlash tajribasini olish<br>
+- O‘z IT loyihalarimni global darajaga olib chiqish
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>SKILLS</h2>
+
+<div class="card">HTML — 95%</div>
+<div class="card">CSS — 92%</div>
+<div class="card">JavaScript — 85%</div>
+<div class="card">UI/UX — 88%</div>
+<div class="card">Telegram Bot Dev — 90%</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>PROJECTS</h2>
+
+<h3>🌐 Web Apps (18)</h3>
+<div class="grid">
+<div class="card">SocialPulse</div>
+<div class="card">StreamNova</div>
+<div class="card">ChatSphere</div>
+<div class="card">DevPortfolio Pro</div>
+<div class="card">ShopVerse</div>
+<div class="card">AdminCore</div>
+<div class="card">DataVision Panel</div>
+<div class="card">WeatherMind</div>
+<div class="card">CalcFlow</div>
+<div class="card">BeatCloud</div>
+<div class="card">LandingForge</div>
+<div class="card">BlogX System</div>
+<div class="card">NewsPulse Live</div>
+<div class="card">CryptoRadar UI</div>
+<div class="card">NFT Galaxy Market</div>
+<div class="card">FormX Builder</div>
+<div class="card">GameHub Arcade</div>
+<div class="card">Neurova AI</div>
+</div>
+
+<h3 style="margin-top:20px;">🤖 Telegram Bots (32)</h3>
+<div class="grid">
+<div class="card">AI Chat Bot</div>
+<div class="card">Music Bot</div>
+<div class="card">File Bot</div>
+<div class="card">Sticker Bot</div>
+<div class="card">Group Bot</div>
+<div class="card">Translator Bot</div>
+<div class="card">Video Bot</div>
+<div class="card">Image Bot</div>
+<div class="card">Quiz Bot</div>
+<div class="card">Game Bot</div>
+
+<div class="card">News Bot</div>
+<div class="card">Weather Bot</div>
+<div class="card">Crypto Bot</div>
+<div class="card">Auto Reply Bot</div>
+<div class="card">GPT Bot</div>
+<div class="card">Spam Filter Bot</div>
+<div class="card">Reminder Bot</div>
+<div class="card">Task Bot</div>
+<div class="card">Search Bot</div>
+<div class="card">Music Bot 2</div>
+
+<div class="card">Image Gen Bot</div>
+<div class="card">Voice Bot</div>
+<div class="card">Downloader Bot</div>
+<div class="card">Admin Bot</div>
+<div class="card">Auto Post Bot</div>
+<div class="card">Link Bot</div>
+<div class="card">PDF Bot</div>
+<div class="card">Currency Bot</div>
+<div class="card">Score Bot</div>
+<div class="card">Stats Bot</div>
+<div class="card">Support Bot</div>
+<div class="card">Nexora AI Bot</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<h2>EXPERIENCE</h2>
+<div class="card">
+✔ 1.5 Years Experience<br>
+✔ Web + Bot Development<br>
+✔ UI/UX Design<br>
+✔ 48+ Projects Completed
+</div>
+</section>
+
+<!-- INTEREST -->
+<section id="interest">
+<h2>INTERESTS</h2>
+<div class="card">
+💻 Coding<br>
+🤖 AI<br>
+🎨 Design<br>
+⚙️ Automation<br>
+🚀 Startup building
+</div>
+</section>
+
+<!-- CONTACT (YANGI) -->
+<section id="contact">
+<h2>CONTACT</h2>
+
+<div class="card">
+📩 Telegram: <b>@user_shukhratov</b>
+</div>
+
+<div class="card">
+📍 Message for collaboration, projects, or bot orders.
+</div>
+
+</section>
+
+<script>
+function show(id){
+  document.querySelectorAll("section").forEach(s=>{
+    s.classList.remove("active");
+  });
+  document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
